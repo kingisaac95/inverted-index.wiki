@@ -25,5 +25,5 @@ This Data Structure is widely used in several scenarios e.g. Cell Phone Lookup (
 * User can click the “Usage guide” button to learn how to use the application
 
 ### Reviewers
-- @saitama
-- @bug
+- [@saitama](https://andela.slack.com/team/saitama)
+- [@olawalequest](https://andela.slack.com/team/olawalequest)
